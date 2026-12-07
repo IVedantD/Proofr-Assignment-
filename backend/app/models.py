@@ -105,6 +105,6 @@ class SendTestRequest(BaseModel):
 
 class SendTestResponse(BaseModel):
     ok: bool
-    mode: Literal["smtp", "mock"]
+    mode: Literal["smtp", "resend", "mock"]
     message: str
     to: EmailStr

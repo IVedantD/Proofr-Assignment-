@@ -54,16 +54,25 @@ app.add_middleware(
 def health() -> dict[str, object]:
     smtp_user = os.getenv("SMTP_USER", "").strip()
     smtp_from = os.getenv("SMTP_FROM", "").strip() or smtp_user
+    test_inbox = (
+        os.getenv("TEST_INBOX", "").strip()
+        or smtp_user
+        or os.getenv("RESEND_TO", "").strip()
+    )
+    resend = bool(os.getenv("RESEND_API_KEY", "").strip())
+    smtp = bool(
+        os.getenv("SMTP_HOST", "").strip()
+        and smtp_user
+        and os.getenv("SMTP_PASSWORD", "").strip()
+    )
     return {
         "ok": True,
         "founders": len(load_founders()),
         "groq": bool(os.getenv("GROQ_API_KEY", "").strip()),
-        "smtp": bool(
-            os.getenv("SMTP_HOST", "").strip()
-            and smtp_user
-            and os.getenv("SMTP_PASSWORD", "").strip()
-        ),
-        "smtp_user": smtp_user or None,
+        "smtp": smtp,
+        "resend": resend,
+        "email": resend or smtp,
+        "smtp_user": test_inbox or None,
         "smtp_from": smtp_from or None,
     }
 
