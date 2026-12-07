@@ -1,0 +1,3065 @@
+[
+  {
+    "id": "harshil-mathur",
+    "name": "Harshil Mathur",
+    "role": "Co-founder & CEO",
+    "company": "Razorpay",
+    "oneLiner": "Payments infrastructure for every Indian business",
+    "sector": "Fintech",
+    "stage": "Series F",
+    "city": "Bengaluru",
+    "raised": "$740M+",
+    "teamSize": "1000+",
+    "founded": 2014,
+    "email": "harshil@razorpay.com",
+    "emailConfidence": "likely",
+    "website": "razorpay.com",
+    "bio": "Built India's default payments stack with Shashank. IIT Roorkee alum focused on developer-first finance infra.",
+    "education": [
+      "IIT Roorkee"
+    ],
+    "pastCompanies": [
+      "Razorpay"
+    ],
+    "skills": [
+      "Product",
+      "Payments",
+      "TypeScript",
+      "Postgres"
+    ],
+    "interests": [
+      "Fintech",
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Razorpay",
+        "period": "2014 – now"
+      }
+    ]
+  },
+  {
+    "id": "abhinav-asthana",
+    "name": "Abhinav Asthana",
+    "role": "Co-founder & CEO",
+    "company": "Postman",
+    "oneLiner": "API platform used by 30M+ developers worldwide",
+    "sector": "Developer tools",
+    "stage": "Series D",
+    "city": "Bengaluru",
+    "raised": "$430M+",
+    "teamSize": "500+",
+    "founded": 2014,
+    "email": "abhinav@postman.com",
+    "emailConfidence": "likely",
+    "website": "postman.com",
+    "bio": "Started Postman as a side project. Scaled API collaboration into a global developer platform.",
+    "education": [],
+    "pastCompanies": [
+      "Yahoo"
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "APIs",
+      "Product"
+    ],
+    "interests": [
+      "Developer tools",
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Postman",
+        "period": "2014 – now"
+      },
+      {
+        "title": "Engineer",
+        "org": "Yahoo",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "nithin-kamath",
+    "name": "Nithin Kamath",
+    "role": "Founder & CEO",
+    "company": "Zerodha",
+    "oneLiner": "India's largest retail broker by active clients",
+    "sector": "Fintech",
+    "stage": "Bootstrapped",
+    "city": "Bengaluru",
+    "raised": "Bootstrapped",
+    "teamSize": "1000+",
+    "founded": 2010,
+    "email": "nithin@zerodha.com",
+    "emailConfidence": "likely",
+    "website": "zerodha.com",
+    "bio": "Built a profitable, product-led brokerage without VC. Obsessed with simplicity and low costs for retail investors.",
+    "education": [],
+    "pastCompanies": [
+      "Zerodha"
+    ],
+    "skills": [
+      "Product",
+      "Markets",
+      "Ops"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Zerodha",
+        "period": "2010 – now"
+      }
+    ]
+  },
+  {
+    "id": "kunal-shah",
+    "name": "Kunal Shah",
+    "role": "Founder",
+    "company": "CRED",
+    "oneLiner": "Credit card rewards and financial products for India's creditworthy",
+    "sector": "Fintech",
+    "stage": "Series F",
+    "city": "Bengaluru",
+    "raised": "$1B+",
+    "teamSize": "500+",
+    "founded": 2018,
+    "email": "kunal@cred.club",
+    "emailConfidence": "likely",
+    "website": "cred.club",
+    "bio": "Serial founder (FreeCharge). Building consumer finance products around trust and taste.",
+    "education": [],
+    "pastCompanies": [
+      "FreeCharge",
+      "CRED"
+    ],
+    "skills": [
+      "Product",
+      "Consumer",
+      "Brand"
+    ],
+    "interests": [
+      "Fintech",
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "CRED",
+        "period": "2018 – now"
+      },
+      {
+        "title": "Founder",
+        "org": "FreeCharge",
+        "period": "2010 – 2015"
+      }
+    ]
+  },
+  {
+    "id": "lalit-keshre",
+    "name": "Lalit Keshre",
+    "role": "Co-founder & CEO",
+    "company": "Groww",
+    "oneLiner": "Investing app for mutual funds, stocks and more",
+    "sector": "Fintech",
+    "stage": "Series E",
+    "city": "Bengaluru",
+    "raised": "$600M+",
+    "teamSize": "500+",
+    "founded": 2016,
+    "email": "lalit@groww.in",
+    "emailConfidence": "likely",
+    "website": "groww.in",
+    "bio": "Ex-Flipkart. Making investing simple for first-time Indian investors.",
+    "education": [
+      "IIT Bombay"
+    ],
+    "pastCompanies": [
+      "Flipkart"
+    ],
+    "skills": [
+      "Product",
+      "Growth",
+      "Fintech"
+    ],
+    "interests": [
+      "Fintech",
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Groww",
+        "period": "2016 – now"
+      },
+      {
+        "title": "Product",
+        "org": "Flipkart",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "vidit-aatrey",
+    "name": "Vidit Aatrey",
+    "role": "Co-founder & CEO",
+    "company": "Meesho",
+    "oneLiner": "Social commerce platform for resellers across Bharat",
+    "sector": "Consumer",
+    "stage": "Series F",
+    "city": "Bengaluru",
+    "raised": "$1B+",
+    "teamSize": "1000+",
+    "founded": 2015,
+    "email": "vidit@meesho.com",
+    "emailConfidence": "likely",
+    "website": "meesho.com",
+    "bio": "IIT Delhi alum. Built Meesho to empower home entrepreneurs through social selling.",
+    "education": [
+      "IIT Delhi"
+    ],
+    "pastCompanies": [
+      "Meesho"
+    ],
+    "skills": [
+      "Product",
+      "Marketplace",
+      "Growth"
+    ],
+    "interests": [
+      "Consumer",
+      "Marketplace"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Meesho",
+        "period": "2015 – now"
+      }
+    ]
+  },
+  {
+    "id": "tanmai-gopal",
+    "name": "Tanmai Gopal",
+    "role": "Co-founder & CEO",
+    "company": "Hasura",
+    "oneLiner": "Instant GraphQL APIs on your existing databases",
+    "sector": "Developer tools",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "raised": "$100M+",
+    "teamSize": "100–250",
+    "founded": 2017,
+    "email": "tanmai@hasura.io",
+    "emailConfidence": "likely",
+    "website": "hasura.io",
+    "bio": "Open-source first. Making data APIs boring and reliable for product engineers.",
+    "education": [],
+    "pastCompanies": [
+      "Hasura"
+    ],
+    "skills": [
+      "GraphQL",
+      "Postgres",
+      "TypeScript",
+      "Go"
+    ],
+    "interests": [
+      "Developer tools",
+      "Open source"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Hasura",
+        "period": "2017 – now"
+      }
+    ]
+  },
+  {
+    "id": "arpit-mohan",
+    "name": "Arpit Mohan",
+    "role": "Co-founder",
+    "company": "Appsmith",
+    "oneLiner": "Open-source low-code platform for internal tools",
+    "sector": "Developer tools",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "raised": "$50M+",
+    "teamSize": "51–100",
+    "founded": 2019,
+    "email": "arpit@appsmith.com",
+    "emailConfidence": "likely",
+    "website": "appsmith.com",
+    "bio": "Building the fastest way for engineers to ship internal apps without fighting UI boilerplate.",
+    "education": [],
+    "pastCompanies": [
+      "Appsmith"
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "Java",
+      "Product"
+    ],
+    "interests": [
+      "Developer tools",
+      "Open source",
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Appsmith",
+        "period": "2019 – now"
+      }
+    ]
+  },
+  {
+    "id": "girish-mathrubootham",
+    "name": "Girish Mathrubootham",
+    "role": "Founder & CEO",
+    "company": "Freshworks",
+    "oneLiner": "Cloud software for sales, marketing and customer support",
+    "sector": "SaaS",
+    "stage": "Public",
+    "city": "Chennai",
+    "raised": "Public (FRSH)",
+    "teamSize": "5000+",
+    "founded": 2010,
+    "email": "girish@freshworks.com",
+    "emailConfidence": "likely",
+    "website": "freshworks.com",
+    "bio": "Built a global SaaS company from Chennai. Proof that India can ship world-class B2B products.",
+    "education": [],
+    "pastCompanies": [
+      "Zoho",
+      "Freshworks"
+    ],
+    "skills": [
+      "SaaS",
+      "Sales",
+      "Product"
+    ],
+    "interests": [
+      "SaaS",
+      "B2B"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Freshworks",
+        "period": "2010 – now"
+      },
+      {
+        "title": "Product",
+        "org": "Zoho",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "nakul-aggarwal",
+    "name": "Nakul Aggarwal",
+    "role": "Co-founder",
+    "company": "BrowserStack",
+    "oneLiner": "Cloud platform for testing websites and mobile apps",
+    "sector": "Developer tools",
+    "stage": "Series B",
+    "city": "Mumbai",
+    "raised": "$250M+",
+    "teamSize": "1000+",
+    "founded": 2011,
+    "email": "nakul@browserstack.com",
+    "emailConfidence": "likely",
+    "website": "browserstack.com",
+    "bio": "Profitable-first developer infra. Making cross-browser and device testing trivial.",
+    "education": [],
+    "pastCompanies": [
+      "BrowserStack"
+    ],
+    "skills": [
+      "Infrastructure",
+      "Product",
+      "QA"
+    ],
+    "interests": [
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "BrowserStack",
+        "period": "2011 – now"
+      }
+    ]
+  },
+  {
+    "id": "sahil-barua",
+    "name": "Sahil Barua",
+    "role": "Co-founder & CEO",
+    "company": "Delhivery",
+    "oneLiner": "Logistics network powering Indian e-commerce",
+    "sector": "Logistics",
+    "stage": "Public",
+    "city": "Gurugram",
+    "raised": "Public",
+    "teamSize": "5000+",
+    "founded": 2011,
+    "email": "sahil@delhivery.com",
+    "emailConfidence": "likely",
+    "website": "delhivery.com",
+    "bio": "IIMB alum. Built the rails behind India's parcel economy.",
+    "education": [
+      "IIM Bangalore"
+    ],
+    "pastCompanies": [
+      "Bain",
+      "Delhivery"
+    ],
+    "skills": [
+      "Ops",
+      "Logistics",
+      "Product"
+    ],
+    "interests": [
+      "Logistics",
+      "Marketplace"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Delhivery",
+        "period": "2011 – now"
+      },
+      {
+        "title": "Consultant",
+        "org": "Bain & Company",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "gaurav-munjal",
+    "name": "Gaurav Munjal",
+    "role": "Co-founder & CEO",
+    "company": "Unacademy",
+    "oneLiner": "Online learning platform for competitive exams in India",
+    "sector": "Edtech",
+    "stage": "Series H",
+    "city": "Bengaluru",
+    "raised": "$800M+",
+    "teamSize": "1000+",
+    "founded": 2015,
+    "email": "gaurav@unacademy.com",
+    "emailConfidence": "likely",
+    "website": "unacademy.com",
+    "bio": "Started as a YouTube educator. Scaled Unacademy into a major Indian edtech brand.",
+    "education": [],
+    "pastCompanies": [
+      "Unacademy"
+    ],
+    "skills": [
+      "Content",
+      "Product",
+      "Growth"
+    ],
+    "interests": [
+      "Edtech",
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Unacademy",
+        "period": "2015 – now"
+      }
+    ]
+  },
+  {
+    "id": "alakh-pandey",
+    "name": "Alakh Pandey",
+    "role": "Founder",
+    "company": "Physics Wallah",
+    "oneLiner": "Affordable online coaching for JEE, NEET and boards",
+    "sector": "Edtech",
+    "stage": "Series A",
+    "city": "Noida",
+    "raised": "$100M+",
+    "teamSize": "1000+",
+    "founded": 2020,
+    "email": "alakh@pw.live",
+    "emailConfidence": "unverified",
+    "website": "pw.live",
+    "bio": "Built a massive education brand from YouTube. Obsessed with affordable quality learning.",
+    "education": [],
+    "pastCompanies": [
+      "Physics Wallah"
+    ],
+    "skills": [
+      "Teaching",
+      "Content",
+      "Brand"
+    ],
+    "interests": [
+      "Edtech",
+      "Education"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Physics Wallah",
+        "period": "2020 – now"
+      }
+    ]
+  },
+  {
+    "id": "peyush-bansal",
+    "name": "Peyush Bansal",
+    "role": "Founder & CEO",
+    "company": "Lenskart",
+    "oneLiner": "Eyewear retail and e-commerce across India",
+    "sector": "Consumer",
+    "stage": "Late stage",
+    "city": "Gurugram",
+    "raised": "$500M+",
+    "teamSize": "1000+",
+    "founded": 2010,
+    "email": "peyush@lenskart.com",
+    "emailConfidence": "likely",
+    "website": "lenskart.com",
+    "bio": "Microsoft alum. Built India's largest eyewear brand with omnichannel retail.",
+    "education": [
+      "McGill University"
+    ],
+    "pastCompanies": [
+      "Microsoft",
+      "Lenskart"
+    ],
+    "skills": [
+      "Retail",
+      "Product",
+      "Brand"
+    ],
+    "interests": [
+      "Consumer",
+      "Retail"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Lenskart",
+        "period": "2010 – now"
+      },
+      {
+        "title": "Engineer",
+        "org": "Microsoft",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "sameer-nigam",
+    "name": "Sameer Nigam",
+    "role": "Co-founder & CEO",
+    "company": "PhonePe",
+    "oneLiner": "UPI payments app used by hundreds of millions",
+    "sector": "Fintech",
+    "stage": "Late stage",
+    "city": "Bengaluru",
+    "raised": "$1B+",
+    "teamSize": "5000+",
+    "founded": 2015,
+    "email": "sameer@phonepe.com",
+    "emailConfidence": "likely",
+    "website": "phonepe.com",
+    "bio": "Ex-Flipkart. Made UPI payments a daily habit for India.",
+    "education": [
+      "UC Berkeley"
+    ],
+    "pastCompanies": [
+      "Flipkart",
+      "PhonePe"
+    ],
+    "skills": [
+      "Payments",
+      "Product",
+      "Scale"
+    ],
+    "interests": [
+      "Fintech",
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "PhonePe",
+        "period": "2015 – now"
+      },
+      {
+        "title": "Leadership",
+        "org": "Flipkart",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "vimal-kumar",
+    "name": "Vimal Kumar",
+    "role": "Founder & CEO",
+    "company": "Juspay",
+    "oneLiner": "Payments experience layer for apps and banks",
+    "sector": "Fintech",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "raised": "$60M+",
+    "teamSize": "250–500",
+    "founded": 2012,
+    "email": "vimal@juspay.in",
+    "emailConfidence": "likely",
+    "website": "juspay.io",
+    "bio": "Deep payments engineering. Powering checkout experiences across Indian fintech.",
+    "education": [
+      "IIT Madras"
+    ],
+    "pastCompanies": [
+      "Juspay"
+    ],
+    "skills": [
+      "Payments",
+      "Haskell",
+      "Systems",
+      "Product"
+    ],
+    "interests": [
+      "Fintech",
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Juspay",
+        "period": "2012 – now"
+      }
+    ]
+  },
+  {
+    "id": "akash-sinha",
+    "name": "Akash Sinha",
+    "role": "Co-founder & CEO",
+    "company": "Cashfree Payments",
+    "oneLiner": "Payments and banking APIs for Indian businesses",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "raised": "$40M+",
+    "teamSize": "250–500",
+    "founded": 2015,
+    "email": "akash@cashfree.com",
+    "emailConfidence": "likely",
+    "website": "cashfree.com",
+    "bio": "Ex-Amazon. Building payouts, collections and banking APIs for startups.",
+    "education": [],
+    "pastCompanies": [
+      "Amazon",
+      "Cashfree"
+    ],
+    "skills": [
+      "Payments",
+      "APIs",
+      "Product"
+    ],
+    "interests": [
+      "Fintech",
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Cashfree Payments",
+        "period": "2015 – now"
+      },
+      {
+        "title": "Engineer",
+        "org": "Amazon",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "raghu-ravinutala",
+    "name": "Raghu Ravinutala",
+    "role": "Co-founder & CEO",
+    "company": "Yellow.ai",
+    "oneLiner": "Conversational AI platform for customer experience",
+    "sector": "AI",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "raised": "$100M+",
+    "teamSize": "250–500",
+    "founded": 2016,
+    "email": "raghu@yellow.ai",
+    "emailConfidence": "likely",
+    "website": "yellow.ai",
+    "bio": "Shipping multilingual AI agents for enterprises. Strong India + global footprint.",
+    "education": [],
+    "pastCompanies": [
+      "Yellow.ai"
+    ],
+    "skills": [
+      "LLMs",
+      "Product",
+      "SaaS",
+      "Python"
+    ],
+    "interests": [
+      "AI",
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Yellow.ai",
+        "period": "2016 – now"
+      }
+    ]
+  },
+  {
+    "id": "abhinav-shashank",
+    "name": "Abhinav Shashank",
+    "role": "Co-founder & CEO",
+    "company": "Innovaccer",
+    "oneLiner": "Healthcare data platform for providers and payers",
+    "sector": "Healthtech",
+    "stage": "Series E",
+    "city": "Noida",
+    "raised": "$375M+",
+    "teamSize": "1000+",
+    "founded": 2014,
+    "email": "abhinav@innovaccer.com",
+    "emailConfidence": "likely",
+    "website": "innovaccer.com",
+    "bio": "Building the data layer for value-based care. India-born, US-scaled healthtech.",
+    "education": [],
+    "pastCompanies": [
+      "Innovaccer"
+    ],
+    "skills": [
+      "Data",
+      "Healthcare",
+      "Product",
+      "Python"
+    ],
+    "interests": [
+      "Healthtech",
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Innovaccer",
+        "period": "2014 – now"
+      }
+    ]
+  },
+  {
+    "id": "jayant-paleti",
+    "name": "Jayant Paleti",
+    "role": "Co-founder",
+    "company": "Darwinbox",
+    "oneLiner": "HR platform for large enterprises across Asia",
+    "sector": "SaaS",
+    "stage": "Series D",
+    "city": "Hyderabad",
+    "raised": "$100M+",
+    "teamSize": "500+",
+    "founded": 2015,
+    "email": "jayant@darwinbox.com",
+    "emailConfidence": "likely",
+    "website": "darwinbox.com",
+    "bio": "Enterprise HR SaaS built for complex org structures in emerging markets.",
+    "education": [
+      "IIM Calcutta"
+    ],
+    "pastCompanies": [
+      "Darwinbox"
+    ],
+    "skills": [
+      "SaaS",
+      "HR Tech",
+      "Product"
+    ],
+    "interests": [
+      "SaaS",
+      "B2B"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Darwinbox",
+        "period": "2015 – now"
+      }
+    ]
+  },
+  {
+    "id": "suumit-shah",
+    "name": "Suumit Shah",
+    "role": "Co-founder",
+    "company": "Dukaan",
+    "oneLiner": "Store builder that helps merchants go online in minutes",
+    "sector": "SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "raised": "$20M+",
+    "teamSize": "51–100",
+    "founded": 2020,
+    "email": "suumit@mydukaan.io",
+    "emailConfidence": "likely",
+    "website": "mydukaan.io",
+    "bio": "Democratising e-commerce tooling for Indian SMBs and creators.",
+    "education": [],
+    "pastCompanies": [
+      "Dukaan"
+    ],
+    "skills": [
+      "Product",
+      "Growth",
+      "React",
+      "TypeScript"
+    ],
+    "interests": [
+      "SaaS",
+      "Consumer",
+      "Marketplace"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Dukaan",
+        "period": "2020 – now"
+      }
+    ]
+  },
+  {
+    "id": "vasanth-kamath",
+    "name": "Vasanth Kamath",
+    "role": "Co-founder & CEO",
+    "company": "smallcase",
+    "oneLiner": "Thematic investing portfolios on Indian markets",
+    "sector": "Fintech",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "raised": "$50M+",
+    "teamSize": "100–250",
+    "founded": 2015,
+    "email": "vasanth@smallcase.com",
+    "emailConfidence": "likely",
+    "website": "smallcase.com",
+    "bio": "Making equity investing model-driven and accessible via broker integrations.",
+    "education": [
+      "IIT Madras"
+    ],
+    "pastCompanies": [
+      "smallcase"
+    ],
+    "skills": [
+      "Fintech",
+      "Product",
+      "Markets"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "smallcase",
+        "period": "2015 – now"
+      }
+    ]
+  },
+  {
+    "id": "anand-jain",
+    "name": "Anand Jain",
+    "role": "Co-founder",
+    "company": "CleverTap",
+    "oneLiner": "Retention and engagement platform for mobile apps",
+    "sector": "SaaS",
+    "stage": "Series D",
+    "city": "Mumbai",
+    "raised": "$170M+",
+    "teamSize": "500+",
+    "founded": 2013,
+    "email": "anand@clevertap.com",
+    "emailConfidence": "likely",
+    "website": "clevertap.com",
+    "bio": "Product analytics and messaging for consumer apps at scale.",
+    "education": [],
+    "pastCompanies": [
+      "CleverTap"
+    ],
+    "skills": [
+      "Product",
+      "Analytics",
+      "Growth"
+    ],
+    "interests": [
+      "SaaS",
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "CleverTap",
+        "period": "2013 – now"
+      }
+    ]
+  },
+  {
+    "id": "rajan-bajaj",
+    "name": "Rajan Bajaj",
+    "role": "Founder & CEO",
+    "company": "Slice",
+    "oneLiner": "Consumer credit and rewards for young India",
+    "sector": "Fintech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "raised": "$200M+",
+    "teamSize": "250–500",
+    "founded": 2016,
+    "email": "rajan@sliceit.com",
+    "emailConfidence": "likely",
+    "website": "sliceit.com",
+    "bio": "Building delightful credit products for millennials and Gen Z.",
+    "education": [
+      "IIT Delhi"
+    ],
+    "pastCompanies": [
+      "Slice"
+    ],
+    "skills": [
+      "Product",
+      "Fintech",
+      "Consumer"
+    ],
+    "interests": [
+      "Fintech",
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Slice",
+        "period": "2016 – now"
+      }
+    ]
+  },
+  {
+    "id": "shashank-nd",
+    "name": "Shashank ND",
+    "role": "Founder & CEO",
+    "company": "Practo",
+    "oneLiner": "Healthcare discovery and practice management",
+    "sector": "Healthtech",
+    "stage": "Late stage",
+    "city": "Bengaluru",
+    "raised": "$200M+",
+    "teamSize": "1000+",
+    "founded": 2008,
+    "email": "shashank@practo.com",
+    "emailConfidence": "likely",
+    "website": "practo.com",
+    "bio": "One of India's early consumer healthtech pioneers. Connecting patients and doctors.",
+    "education": [
+      "NITK Surathkal"
+    ],
+    "pastCompanies": [
+      "Practo"
+    ],
+    "skills": [
+      "Product",
+      "Healthcare",
+      "Marketplace"
+    ],
+    "interests": [
+      "Healthtech"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Practo",
+        "period": "2008 – now"
+      }
+    ]
+  },
+  {
+    "id": "farooq-adam",
+    "name": "Farooq Adam",
+    "role": "Co-founder & CTO",
+    "company": "Sarvam AI",
+    "oneLiner": "Sovereign AI models and voice for Indian languages",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "raised": "$50M+",
+    "teamSize": "51–100",
+    "founded": 2023,
+    "email": "farooq@sarvam.ai",
+    "emailConfidence": "unverified",
+    "website": "sarvam.ai",
+    "bio": "Building foundational AI for India — models that understand Bharat's languages and context.",
+    "education": [],
+    "pastCompanies": [
+      "ShareChat",
+      "Sarvam AI"
+    ],
+    "skills": [
+      "LLMs",
+      "Python",
+      "ML",
+      "Speech"
+    ],
+    "interests": [
+      "AI",
+      "Open source"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CTO",
+        "org": "Sarvam AI",
+        "period": "2023 – now"
+      },
+      {
+        "title": "Engineering leadership",
+        "org": "ShareChat",
+        "period": "Earlier"
+      }
+    ]
+  },
+  {
+    "id": "soumyadeep-mukherjee",
+    "name": "Soumyadeep Mukherjee",
+    "role": "Co-founder",
+    "company": "Portkey",
+    "oneLiner": "AI gateway and observability for production LLM apps",
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "raised": "$3M+",
+    "teamSize": "1–10",
+    "founded": 2023,
+    "email": "soumyadeep@portkey.ai",
+    "emailConfidence": "unverified",
+    "website": "portkey.ai",
+    "bio": "Infra for teams shipping reliable AI features — routing, guardrails, and observability.",
+    "education": [],
+    "pastCompanies": [
+      "Portkey"
+    ],
+    "skills": [
+      "TypeScript",
+      "LLMs",
+      "Postgres",
+      "APIs"
+    ],
+    "interests": [
+      "AI",
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Portkey",
+        "period": "2023 – now"
+      }
+    ]
+  },
+  {
+    "id": "varun-mayya",
+    "name": "Varun Mayya",
+    "role": "Founder",
+    "company": "Auke",
+    "oneLiner": "AI-native products and media from an India-first studio",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "Early",
+    "teamSize": "1–10",
+    "founded": 2023,
+    "email": "varun@auke.co",
+    "emailConfidence": "unverified",
+    "website": "auke.co",
+    "bio": "Builder-creator shipping AI products and educating India's next founders.",
+    "education": [],
+    "pastCompanies": [
+      "Avalon Meta",
+      "Auke"
+    ],
+    "skills": [
+      "Product",
+      "AI",
+      "Content",
+      "TypeScript"
+    ],
+    "interests": [
+      "AI",
+      "Consumer",
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Auke",
+        "period": "2023 – now"
+      }
+    ]
+  },
+  {
+    "id": "shayak-mazumder",
+    "name": "Shayak Mazumder",
+    "role": "Co-founder & CEO",
+    "company": "Adya AI",
+    "oneLiner": "Enterprise AI and LLM agents for business workflows",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2023,
+    "email": "shayak.mazumder@adya.ai",
+    "emailConfidence": "likely",
+    "website": "adya.ai",
+    "bio": "Building enterprise AI agents and LLM workflows for Indian and global teams.",
+    "education": [],
+    "pastCompanies": [
+      "Adya AI"
+    ],
+    "skills": [
+      "Python",
+      "LLMs",
+      "Product",
+      "SaaS"
+    ],
+    "interests": [
+      "AI",
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Adya AI",
+        "period": "2023 – now"
+      }
+    ]
+  },
+  {
+    "id": "rajat-shukla",
+    "name": "Rajat Shukla",
+    "role": "Founder",
+    "company": "AppEQ",
+    "oneLiner": "B2B SaaS customer success AI",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2021,
+    "email": "rajat@appeq.ai",
+    "emailConfidence": "likely",
+    "website": "appeq.ai",
+    "bio": "Building AI for customer success and B2B SaaS retention workflows.",
+    "education": [],
+    "pastCompanies": [
+      "AppEQ"
+    ],
+    "skills": [
+      "SaaS",
+      "Product",
+      "AI",
+      "TypeScript"
+    ],
+    "interests": [
+      "SaaS",
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "AppEQ",
+        "period": "2021 – now"
+      }
+    ]
+  },
+  {
+    "id": "vikas-jain-acviss",
+    "name": "Vikas Jain",
+    "role": "Founder & CEO",
+    "company": "Acviss Technologies",
+    "oneLiner": "Brand protection and anti-counterfeiting technology",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2018,
+    "email": "vikas@acviss.com",
+    "emailConfidence": "likely",
+    "website": "acviss.com",
+    "bio": "Building tech to authenticate products and fight counterfeits for brands.",
+    "education": [],
+    "pastCompanies": [
+      "Acviss Technologies"
+    ],
+    "skills": [
+      "Product",
+      "Mobile",
+      "APIs",
+      "Security"
+    ],
+    "interests": [
+      "SaaS",
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Acviss Technologies",
+        "period": "2018 – now"
+      }
+    ]
+  },
+  {
+    "id": "gunjan-jhajharia",
+    "name": "Gunjan Jhajharia",
+    "role": "Co-founder",
+    "company": "Aaklan",
+    "oneLiner": "EdTech for coding and AI education",
+    "sector": "Edtech",
+    "stage": "Early",
+    "city": "Jaipur",
+    "raised": "n/a",
+    "teamSize": "2–10",
+    "founded": 2022,
+    "email": "gunjan@aaklan.com",
+    "emailConfidence": "likely",
+    "website": "aaklan.com",
+    "bio": "Building coding and AI learning experiences for students in India.",
+    "education": [],
+    "pastCompanies": [
+      "Aaklan"
+    ],
+    "skills": [
+      "Product",
+      "Education",
+      "AI"
+    ],
+    "interests": [
+      "Edtech",
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Aaklan",
+        "period": "2022 – now"
+      }
+    ]
+  },
+  {
+    "id": "ravi-kaushik",
+    "name": "Ravi Kaushik",
+    "role": "CEO",
+    "company": "AIRTH",
+    "oneLiner": "CleanTech air purification products",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Gurugram",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2019,
+    "email": "ravi@airth.in",
+    "emailConfidence": "likely",
+    "website": "airth.in",
+    "bio": "Building air purification and CleanTech products for Indian homes and offices.",
+    "education": [],
+    "pastCompanies": [
+      "AIRTH"
+    ],
+    "skills": [
+      "Product",
+      "Hardware",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer",
+      "Healthtech"
+    ],
+    "experience": [
+      {
+        "title": "CEO",
+        "org": "AIRTH",
+        "period": "2019 – now"
+      }
+    ]
+  },
+  {
+    "id": "nidhi-panchmal",
+    "name": "Nidhi Panchmal",
+    "role": "Founder",
+    "company": "Arva Health",
+    "oneLiner": "HealthTech fertility care platform",
+    "sector": "Healthtech",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2021,
+    "email": "nidhi@arvahealth.co",
+    "emailConfidence": "likely",
+    "website": "arvahealth.co",
+    "bio": "Building fertility and women's health products with a clinical + digital approach.",
+    "education": [],
+    "pastCompanies": [
+      "Arva Health"
+    ],
+    "skills": [
+      "Product",
+      "Healthtech",
+      "Ops"
+    ],
+    "interests": [
+      "Healthtech"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Arva Health",
+        "period": "2021 – now"
+      }
+    ]
+  },
+  {
+    "id": "siddharth-jena",
+    "name": "Dr. Siddharth Jena",
+    "role": "Founder",
+    "company": "Akashalabdhi Space",
+    "oneLiner": "SpaceTech orbital habitats research",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "2–10",
+    "founded": 2022,
+    "email": "siddharth@akashalabdhi.space",
+    "emailConfidence": "unverified",
+    "website": "akashalabdhi.space",
+    "bio": "Early SpaceTech work around orbital habitats and related systems research.",
+    "education": [],
+    "pastCompanies": [
+      "Akashalabdhi Space"
+    ],
+    "skills": [
+      "Engineering",
+      "Research",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Akashalabdhi Space",
+        "period": "2022 – now"
+      }
+    ]
+  },
+  {
+    "id": "jainul-abedin",
+    "name": "Jainul Abedin",
+    "role": "Founder & CEO",
+    "company": "Abyom",
+    "oneLiner": "SpaceTech and defence aerospace / reusable rockets",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "jainul.abedin@abyom.in",
+    "emailConfidence": "likely",
+    "website": "abyom.in",
+    "bio": "Building aerospace and reusable rocket technology from India.",
+    "education": [],
+    "pastCompanies": [
+      "Abyom"
+    ],
+    "skills": [
+      "Engineering",
+      "Hardware",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Abyom",
+        "period": "2020 – now"
+      }
+    ]
+  },
+  {
+    "id": "harshit-mehta",
+    "name": "Harshit Mehta",
+    "role": "Founder",
+    "company": "AamKesari",
+    "oneLiner": "AgriTech D2C food brand",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "2–10",
+    "founded": 2021,
+    "email": "harshit@aamkesari.in",
+    "emailConfidence": "likely",
+    "website": "aamkesari.in",
+    "bio": "Building an AgriTech / D2C food brand rooted in Indian produce.",
+    "education": [],
+    "pastCompanies": [
+      "AamKesari"
+    ],
+    "skills": [
+      "Product",
+      "Ops",
+      "Consumer"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "AamKesari",
+        "period": "2021 – now"
+      }
+    ]
+  },
+  {
+    "id": "prabal-canopi",
+    "name": "Prabal",
+    "role": "Founder",
+    "company": "Canopi India",
+    "oneLiner": "FinTech supply chain finance",
+    "sector": "Fintech",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "prabal@canopi.in",
+    "emailConfidence": "likely",
+    "website": "canopi.in",
+    "bio": "Building supply-chain finance products for Indian businesses.",
+    "education": [],
+    "pastCompanies": [
+      "Canopi India"
+    ],
+    "skills": [
+      "Fintech",
+      "Product",
+      "APIs"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Canopi India",
+        "period": "2020 – now"
+      }
+    ]
+  },
+  {
+    "id": "aditya-paul",
+    "name": "Aditya Paul",
+    "role": "Founder",
+    "company": "GullyHire",
+    "oneLiner": "AI recruiting and career-tech",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "2–10",
+    "founded": 2023,
+    "email": "hello@gullyhire.in",
+    "emailConfidence": "unverified",
+    "website": "gullyhire.in",
+    "bio": "Building AI-assisted recruiting and career tools for India.",
+    "education": [],
+    "pastCompanies": [
+      "GullyHire"
+    ],
+    "skills": [
+      "AI",
+      "Product",
+      "Recruiting"
+    ],
+    "interests": [
+      "AI",
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "GullyHire",
+        "period": "2023 – now"
+      }
+    ]
+  },
+  {
+    "id": "amritanshu-jain",
+    "name": "Amritanshu Jain",
+    "role": "Co-founder",
+    "company": "Simplismart",
+    "oneLiner": "Generative AI and LLM inference infrastructure",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2023,
+    "email": "contact@simplismart.ai",
+    "emailConfidence": "unverified",
+    "website": "simplismart.ai",
+    "bio": "Building LLM inference and generative AI infrastructure for teams shipping AI products.",
+    "education": [],
+    "pastCompanies": [
+      "Simplismart"
+    ],
+    "skills": [
+      "Python",
+      "LLMs",
+      "Infra",
+      "MLOps"
+    ],
+    "interests": [
+      "AI",
+      "Developer tools"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Simplismart",
+        "period": "2023 – now"
+      }
+    ]
+  },
+  {
+    "id": "sanskriti-dawle",
+    "name": "Sanskriti Dawle",
+    "role": "Co-founder",
+    "company": "Thinkerbell Labs",
+    "oneLiner": "Assistive hardware and EdTech for accessibility",
+    "sector": "Edtech",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2016,
+    "email": "careers@thinkerbelllabs.com",
+    "emailConfidence": "unverified",
+    "website": "thinkerbelllabs.com",
+    "bio": "Building assistive learning hardware and EdTech products from Bengaluru.",
+    "education": [],
+    "pastCompanies": [
+      "Thinkerbell Labs"
+    ],
+    "skills": [
+      "Hardware",
+      "Product",
+      "Education"
+    ],
+    "interests": [
+      "Edtech",
+      "Healthtech"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Thinkerbell Labs",
+        "period": "2016 – now"
+      }
+    ]
+  },
+  {
+    "id": "jagdish-sagar",
+    "name": "Jagdish Sagar",
+    "role": "Founder",
+    "company": "Myplug",
+    "oneLiner": "EV charging infrastructure",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "2–10",
+    "founded": 2021,
+    "email": "charge@myplug.co.in",
+    "emailConfidence": "unverified",
+    "website": "myplug.co.in",
+    "bio": "Building EV charging infrastructure products in India.",
+    "education": [],
+    "pastCompanies": [
+      "Myplug"
+    ],
+    "skills": [
+      "Hardware",
+      "Ops",
+      "Product"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Myplug",
+        "period": "2021 – now"
+      }
+    ]
+  },
+  {
+    "id": "siddhant-saurabh",
+    "name": "Siddhant Saurabh",
+    "role": "Co-founder",
+    "company": "Zupee",
+    "oneLiner": "Skill-based gaming",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Gurugram",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "siddhant@zupee.in",
+    "emailConfidence": "likely",
+    "website": "zupee.in",
+    "bio": "Building skill-based gaming in India.",
+    "education": [],
+    "pastCompanies": [
+      "Zupee"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Zupee",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "ishendra-agarwal",
+    "name": "Ishendra Agarwal",
+    "role": "Founder & CEO",
+    "company": "GIVA",
+    "oneLiner": "D2C silver jewellery",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "ishendra@giva.co",
+    "emailConfidence": "likely",
+    "website": "giva.co",
+    "bio": "Building d2c silver jewellery in India.",
+    "education": [],
+    "pastCompanies": [
+      "GIVA"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "GIVA",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "chirag-jain",
+    "name": "Chirag Jain",
+    "role": "Co-founder & CTO",
+    "company": "EndureAir Systems",
+    "oneLiner": "Aerospace and autonomous drones",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Kanpur",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "chirag@endureair.tech",
+    "emailConfidence": "likely",
+    "website": "endureair.tech",
+    "bio": "Building aerospace and autonomous drones in India.",
+    "education": [],
+    "pastCompanies": [
+      "EndureAir Systems"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CTO",
+        "org": "EndureAir Systems",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "ayush-bansal",
+    "name": "Ayush Bansal",
+    "role": "Co-founder & CTO",
+    "company": "Unicohub",
+    "oneLiner": "SaaS and tech solutions",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "ayushb@unicohub.com",
+    "emailConfidence": "likely",
+    "website": "unicohub.com",
+    "bio": "Building saas and tech solutions in India.",
+    "education": [],
+    "pastCompanies": [
+      "Unicohub"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CTO",
+        "org": "Unicohub",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "varun-khare",
+    "name": "Varun Khare",
+    "role": "Co-founder & CEO",
+    "company": "NimbleEdge",
+    "oneLiner": "On-device edge AI and ML",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "vkkhare@nimbleedge.ai",
+    "emailConfidence": "likely",
+    "website": "nimbleedge.ai",
+    "bio": "Building on-device edge ai and ml in India.",
+    "education": [],
+    "pastCompanies": [
+      "NimbleEdge"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "NimbleEdge",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "siddharth-sikka",
+    "name": "Siddharth Sikka",
+    "role": "Co-founder",
+    "company": "Battery Smart",
+    "oneLiner": "EV battery swapping network",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Gurugram",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "siddharth@batterysmart.in",
+    "emailConfidence": "likely",
+    "website": "batterysmart.in",
+    "bio": "Building ev battery swapping network in India.",
+    "education": [],
+    "pastCompanies": [
+      "Battery Smart"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Battery Smart",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "sudhakar-gorti",
+    "name": "Sudhakar Gorti",
+    "role": "Co-founder",
+    "company": "LeadSquared",
+    "oneLiner": "SaaS CRM and marketing automation",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "sudhakar@leadsquared.com",
+    "emailConfidence": "likely",
+    "website": "leadsquared.com",
+    "bio": "Building saas crm and marketing automation in India.",
+    "education": [],
+    "pastCompanies": [
+      "LeadSquared"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "LeadSquared",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "nimish-sharma",
+    "name": "Nimish Sharma",
+    "role": "Co-founder & CEO",
+    "company": "Workex",
+    "oneLiner": "HRTech and hiring platform",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "nimish@workex.xyz",
+    "emailConfidence": "likely",
+    "website": "workex.xyz",
+    "bio": "Building hrtech and hiring platform in India.",
+    "education": [],
+    "pastCompanies": [
+      "Workex"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CEO",
+        "org": "Workex",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "tuhin-sharma",
+    "name": "Tuhin Sharma",
+    "role": "Co-founder",
+    "company": "Accio Robotics",
+    "oneLiner": "Warehouse and industrial robotics",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "tuhin@acciorobotics.com",
+    "emailConfidence": "likely",
+    "website": "acciorobotics.com",
+    "bio": "Building warehouse and industrial robotics in India.",
+    "education": [],
+    "pastCompanies": [
+      "Accio Robotics"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Accio Robotics",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "videt-jaiswal",
+    "name": "Videt Jaiswal",
+    "role": "Founder & CEO",
+    "company": "Airblack",
+    "oneLiner": "EdTech and creator upskilling",
+    "sector": "Edtech",
+    "stage": "Early",
+    "city": "Gurugram",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "videt@airblack.co",
+    "emailConfidence": "likely",
+    "website": "airblack.co",
+    "bio": "Building edtech and creator upskilling in India.",
+    "education": [],
+    "pastCompanies": [
+      "Airblack"
+    ],
+    "skills": [
+      "Product",
+      "Education"
+    ],
+    "interests": [
+      "Edtech"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Airblack",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "mohak-biala",
+    "name": "Mohak Biala",
+    "role": "Co-founder",
+    "company": "AIMSwasthya",
+    "oneLiner": "HealthTech and digital care",
+    "sector": "Healthtech",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "mohak@aimswasthya.com",
+    "emailConfidence": "likely",
+    "website": "aimswasthya.com",
+    "bio": "Building healthtech and digital care in India.",
+    "education": [],
+    "pastCompanies": [
+      "AIMSwasthya"
+    ],
+    "skills": [
+      "Product",
+      "Healthtech"
+    ],
+    "interests": [
+      "Healthtech"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "AIMSwasthya",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "shikha-gupta",
+    "name": "Shikha Gupta",
+    "role": "CEO",
+    "company": "Aapastech",
+    "oneLiner": "IT and software engineering",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "shikha@aapastech.com",
+    "emailConfidence": "likely",
+    "website": "aapastech.com",
+    "bio": "Building it and software engineering in India.",
+    "education": [],
+    "pastCompanies": [
+      "Aapastech"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "CEO",
+        "org": "Aapastech",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "ketki-agarwal",
+    "name": "Ketki Agarwal",
+    "role": "Founder & CEO",
+    "company": "Adhiyam",
+    "oneLiner": "Consumer and tech ventures",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "ketki@adhiyam.com",
+    "emailConfidence": "likely",
+    "website": "adhiyam.com",
+    "bio": "Building consumer and tech ventures in India.",
+    "education": [],
+    "pastCompanies": [
+      "Adhiyam"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Adhiyam",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "markand-pathak",
+    "name": "Markand Pathak",
+    "role": "Co-founder",
+    "company": "Anedya Systems",
+    "oneLiner": "Industrial IoT and cloud infrastructure",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Ahmedabad",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "markand.pathak@anedya.io",
+    "emailConfidence": "likely",
+    "website": "anedya.io",
+    "bio": "Building industrial iot and cloud infrastructure in India.",
+    "education": [],
+    "pastCompanies": [
+      "Anedya Systems"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Anedya Systems",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "abhishek-chhazed",
+    "name": "Abhishek Chhazed",
+    "role": "Founder",
+    "company": "recycleX",
+    "oneLiner": "CleanTech and sustainable materials",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "abhishek.chhazed@recyclex.in",
+    "emailConfidence": "likely",
+    "website": "recyclex.in",
+    "bio": "Building cleantech and sustainable materials in India.",
+    "education": [],
+    "pastCompanies": [
+      "recycleX"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "recycleX",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "pratik-gadkar",
+    "name": "Pratik Gadkar",
+    "role": "Founder",
+    "company": "Technoventor Innovations",
+    "oneLiner": "EdTech, robotics and AI labs",
+    "sector": "Edtech",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "pratik@technoventor.com",
+    "emailConfidence": "likely",
+    "website": "technoventor.com",
+    "bio": "Building edtech, robotics and ai labs in India.",
+    "education": [],
+    "pastCompanies": [
+      "Technoventor Innovations"
+    ],
+    "skills": [
+      "Product",
+      "Education"
+    ],
+    "interests": [
+      "Edtech"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Technoventor Innovations",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "chirag-panchal",
+    "name": "Chirag Panchal",
+    "role": "Founder",
+    "company": "ENERLYF",
+    "oneLiner": "Smart energy and IoT automation",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Ahmedabad",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "chirag@enerlyf.com",
+    "emailConfidence": "likely",
+    "website": "enerlyf.com",
+    "bio": "Building smart energy and iot automation in India.",
+    "education": [],
+    "pastCompanies": [
+      "ENERLYF"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "ENERLYF",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "chitraank-gupta",
+    "name": "Chitraank Gupta",
+    "role": "Founder",
+    "company": "Locsale",
+    "oneLiner": "Hyperlocal e-commerce tech",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "chitraank.gupta@locsale.com",
+    "emailConfidence": "likely",
+    "website": "locsale.com",
+    "bio": "Building hyperlocal e-commerce tech in India.",
+    "education": [],
+    "pastCompanies": [
+      "Locsale"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Locsale",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "miral-songhela",
+    "name": "Miral Songhela",
+    "role": "Founder",
+    "company": "Feeltech Digivation",
+    "oneLiner": "Digital transformation and software",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "miral@feeltechdigivation.com",
+    "emailConfidence": "likely",
+    "website": "feeltechdigivation.com",
+    "bio": "Building digital transformation and software in India.",
+    "education": [],
+    "pastCompanies": [
+      "Feeltech Digivation"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Feeltech Digivation",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "sachinkumar-shah",
+    "name": "Sachinkumar Shah",
+    "role": "Founder",
+    "company": "Litair Solutions",
+    "oneLiner": "Enterprise IT and software services",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "sachin@litairsolutions.com",
+    "emailConfidence": "likely",
+    "website": "litairsolutions.com",
+    "bio": "Building enterprise it and software services in India.",
+    "education": [],
+    "pastCompanies": [
+      "Litair Solutions"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Litair Solutions",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "hitesh-rathi",
+    "name": "Hitesh Rathi",
+    "role": "Co-founder",
+    "company": "Aadvik Foods",
+    "oneLiner": "D2C dairy and agri-food",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "hitesh@aadvikfoods.com",
+    "emailConfidence": "likely",
+    "website": "aadvikfoods.com",
+    "bio": "Building d2c dairy and agri-food in India.",
+    "education": [],
+    "pastCompanies": [
+      "Aadvik Foods"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Aadvik Foods",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "abhinav-airan",
+    "name": "Abhinav Airan",
+    "role": "Co-founder",
+    "company": "Magnimus",
+    "oneLiner": "Software and product engineering",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "abhinav@magnimus.com",
+    "emailConfidence": "likely",
+    "website": "magnimus.com",
+    "bio": "Building software and product engineering in India.",
+    "education": [],
+    "pastCompanies": [
+      "Magnimus"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Magnimus",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "siddhant-manocha",
+    "name": "Siddhant Manocha",
+    "role": "Co-founder",
+    "company": "Curience Tech",
+    "oneLiner": "AI and data analytics",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "siddhant@curience.in",
+    "emailConfidence": "likely",
+    "website": "curience.in",
+    "bio": "Building ai and data analytics in India.",
+    "education": [],
+    "pastCompanies": [
+      "Curience Tech"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Curience Tech",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "akashjyoti-das",
+    "name": "Akashjyoti Das",
+    "role": "Founder",
+    "company": "FoodioTech",
+    "oneLiner": "FoodTech and restaurant SaaS",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "akash@foodiotech.com",
+    "emailConfidence": "likely",
+    "website": "foodiotech.com",
+    "bio": "Building foodtech and restaurant saas in India.",
+    "education": [],
+    "pastCompanies": [
+      "FoodioTech"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "FoodioTech",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "subrata-khan",
+    "name": "Subrata Khan",
+    "role": "Founder & CEO",
+    "company": "FusionQuant",
+    "oneLiner": "FinTech and quantitative analytics",
+    "sector": "Fintech",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "subrata@fusionquant.in",
+    "emailConfidence": "likely",
+    "website": "fusionquant.in",
+    "bio": "Building fintech and quantitative analytics in India.",
+    "education": [],
+    "pastCompanies": [
+      "FusionQuant"
+    ],
+    "skills": [
+      "Product",
+      "APIs",
+      "Payments"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "FusionQuant",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "ankit-gera",
+    "name": "Ankit Gera",
+    "role": "Co-founder",
+    "company": "Junio",
+    "oneLiner": "FinTech and youth payments",
+    "sector": "Fintech",
+    "stage": "Early",
+    "city": "Gurugram",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "ankit@junio.in",
+    "emailConfidence": "likely",
+    "website": "junio.in",
+    "bio": "Building fintech and youth payments in India.",
+    "education": [],
+    "pastCompanies": [
+      "Junio"
+    ],
+    "skills": [
+      "Product",
+      "APIs",
+      "Payments"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Junio",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "mayank-varshney",
+    "name": "Mayank Varshney",
+    "role": "Co-founder",
+    "company": "Grow Simplee",
+    "oneLiner": "E-commerce logistics and fulfillment",
+    "sector": "Logistics",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "mayank@growsimplee.com",
+    "emailConfidence": "likely",
+    "website": "growsimplee.com",
+    "bio": "Building e-commerce logistics and fulfillment in India.",
+    "education": [],
+    "pastCompanies": [
+      "Grow Simplee"
+    ],
+    "skills": [
+      "Product",
+      "Ops",
+      "APIs"
+    ],
+    "interests": [
+      "Logistics"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Grow Simplee",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "abhishek-ranjan",
+    "name": "Abhishek Ranjan",
+    "role": "Founder",
+    "company": "Zettabolt",
+    "oneLiner": "Semiconductor and hardware engineering",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "aranjan@zettabolt.com",
+    "emailConfidence": "likely",
+    "website": "zettabolt.com",
+    "bio": "Building semiconductor and hardware engineering in India.",
+    "education": [],
+    "pastCompanies": [
+      "Zettabolt"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Zettabolt",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "khwaab-bansal",
+    "name": "Khwaab Bansal",
+    "role": "Co-founder",
+    "company": "NetPaisa",
+    "oneLiner": "FinTech and digital lending",
+    "sector": "Fintech",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "khwaab@netpaisa.com",
+    "emailConfidence": "likely",
+    "website": "netpaisa.com",
+    "bio": "Building fintech and digital lending in India.",
+    "education": [],
+    "pastCompanies": [
+      "NetPaisa"
+    ],
+    "skills": [
+      "Product",
+      "APIs",
+      "Payments"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "NetPaisa",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "nishant-shukla",
+    "name": "Nishant Shukla",
+    "role": "Co-founder",
+    "company": "Wyse",
+    "oneLiner": "Tech and consumer platforms",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "nishant@wyse.co.in",
+    "emailConfidence": "likely",
+    "website": "wyse.co.in",
+    "bio": "Building tech and consumer platforms in India.",
+    "education": [],
+    "pastCompanies": [
+      "Wyse"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Wyse",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "shubham-gupta",
+    "name": "Shubham Gupta",
+    "role": "Founder",
+    "company": "ConnectedH",
+    "oneLiner": "HealthTech and diagnostics logistics",
+    "sector": "Healthtech",
+    "stage": "Early",
+    "city": "Gurugram",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "shubham@connectedh.com",
+    "emailConfidence": "likely",
+    "website": "connectedh.com",
+    "bio": "Building healthtech and diagnostics logistics in India.",
+    "education": [],
+    "pastCompanies": [
+      "ConnectedH"
+    ],
+    "skills": [
+      "Product",
+      "Healthtech"
+    ],
+    "interests": [
+      "Healthtech"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "ConnectedH",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "aatish-patel",
+    "name": "Aatish Patel",
+    "role": "Founder",
+    "company": "JustPing",
+    "oneLiner": "Conversational AI and messaging",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "aatish@justping.io",
+    "emailConfidence": "likely",
+    "website": "justping.io",
+    "bio": "Building conversational ai and messaging in India.",
+    "education": [],
+    "pastCompanies": [
+      "JustPing"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "JustPing",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "niladri-paul",
+    "name": "Dr. Niladri Paul",
+    "role": "Founder",
+    "company": "BraKetLab",
+    "oneLiner": "Quantum and deeptech research",
+    "sector": "AI",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "niladri@braketlab.com",
+    "emailConfidence": "likely",
+    "website": "braketlab.com",
+    "bio": "Building quantum and deeptech research in India.",
+    "education": [],
+    "pastCompanies": [
+      "BraKetLab"
+    ],
+    "skills": [
+      "Python",
+      "ML",
+      "Product"
+    ],
+    "interests": [
+      "AI"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "BraKetLab",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "shrikant-bhole",
+    "name": "Shrikant Bhole",
+    "role": "Co-founder",
+    "company": "Flexli",
+    "oneLiner": "Supply chain and industrial tech",
+    "sector": "Logistics",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "shrikant@flexli.in",
+    "emailConfidence": "likely",
+    "website": "flexli.in",
+    "bio": "Building supply chain and industrial tech in India.",
+    "education": [],
+    "pastCompanies": [
+      "Flexli"
+    ],
+    "skills": [
+      "Product",
+      "Ops",
+      "APIs"
+    ],
+    "interests": [
+      "Logistics"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Flexli",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "ashok-das",
+    "name": "Ashok Das",
+    "role": "Founder & CEO",
+    "company": "Sunmoksha",
+    "oneLiner": "CleanTech and smart microgrids",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Bengaluru",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "das@sunmoksha.com",
+    "emailConfidence": "likely",
+    "website": "sunmoksha.com",
+    "bio": "Building cleantech and smart microgrids in India.",
+    "education": [],
+    "pastCompanies": [
+      "Sunmoksha"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Sunmoksha",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "vinod-deshmukh",
+    "name": "Vinod Deshmukh",
+    "role": "Co-founder",
+    "company": "Sanohub Technologies",
+    "oneLiner": "IT and software development",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Pune",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "vinod@sanohub.com",
+    "emailConfidence": "likely",
+    "website": "sanohub.com",
+    "bio": "Building it and software development in India.",
+    "education": [],
+    "pastCompanies": [
+      "Sanohub Technologies"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder",
+        "org": "Sanohub Technologies",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "mukesh-singh",
+    "name": "Mukesh Singh",
+    "role": "Founder",
+    "company": "Zop",
+    "oneLiner": "Quick commerce and retail tech",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "mukesh@zop.in",
+    "emailConfidence": "likely",
+    "website": "zop.in",
+    "bio": "Building quick commerce and retail tech in India.",
+    "education": [],
+    "pastCompanies": [
+      "Zop"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Zop",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "sooraj-surendran",
+    "name": "Sooraj Surendran",
+    "role": "Founder",
+    "company": "Alphageek Enterprises",
+    "oneLiner": "Software and digital engineering",
+    "sector": "SaaS",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "sooraj@alphageek.in",
+    "emailConfidence": "likely",
+    "website": "alphageek.in",
+    "bio": "Building software and digital engineering in India.",
+    "education": [],
+    "pastCompanies": [
+      "Alphageek Enterprises"
+    ],
+    "skills": [
+      "Product",
+      "TypeScript",
+      "SaaS"
+    ],
+    "interests": [
+      "SaaS"
+    ],
+    "experience": [
+      {
+        "title": "Founder",
+        "org": "Alphageek Enterprises",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "raj-shah",
+    "name": "Raj Shah",
+    "role": "Founder & CEO",
+    "company": "Cosmo Ecosystem Care",
+    "oneLiner": "Sustainability and environmental tech",
+    "sector": "Consumer",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "ceo@cecllp.in",
+    "emailConfidence": "likely",
+    "website": "cecllp.in",
+    "bio": "Building sustainability and environmental tech in India.",
+    "education": [],
+    "pastCompanies": [
+      "Cosmo Ecosystem Care"
+    ],
+    "skills": [
+      "Product",
+      "Ops"
+    ],
+    "interests": [
+      "Consumer"
+    ],
+    "experience": [
+      {
+        "title": "Founder & CEO",
+        "org": "Cosmo Ecosystem Care",
+        "period": "Present"
+      }
+    ]
+  },
+  {
+    "id": "manoj-ramaswamy",
+    "name": "Manoj Ramaswamy",
+    "role": "Co-founder & CFO",
+    "company": "Agrosperity Tech Solutions",
+    "oneLiner": "AgriTech and rural FinTech",
+    "sector": "Fintech",
+    "stage": "Early",
+    "city": "Remote",
+    "raised": "n/a",
+    "teamSize": "11–50",
+    "founded": 2020,
+    "email": "manoj@agrosperity.com",
+    "emailConfidence": "likely",
+    "website": "agrosperity.com",
+    "bio": "Building agritech and rural fintech in India.",
+    "education": [],
+    "pastCompanies": [
+      "Agrosperity Tech Solutions"
+    ],
+    "skills": [
+      "Product",
+      "APIs",
+      "Payments"
+    ],
+    "interests": [
+      "Fintech"
+    ],
+    "experience": [
+      {
+        "title": "Co-founder & CFO",
+        "org": "Agrosperity Tech Solutions",
+        "period": "Present"
+      }
+    ]
+  }
+]
