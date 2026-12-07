@@ -40,14 +40,27 @@ def _build_body(founder: Founder, draft: Draft) -> str:
     )
 
 
+def _resend_from() -> str:
+    """Resend accepts 'email@x.com' or 'Name <email@x.com>'. Strip bad env quoting."""
+    raw = os.getenv("RESEND_FROM", "").strip().strip('"').strip("'").strip()
+    if not raw:
+        return "Foundry Mail <onboarding@resend.dev>"
+    # Plain email
+    if "@" in raw and "<" not in raw and ">" not in raw and " " not in raw:
+        return raw
+    # Name <email>
+    if "<" in raw and raw.endswith(">") and "@" in raw:
+        return raw
+    # Fallback — onboarding address always works on Resend free
+    return "Foundry Mail <onboarding@resend.dev>"
+
+
 def _send_via_resend(
     profile: UserProfile, founder: Founder, draft: Draft, to_addr: str
 ) -> SendTestResponse:
     """HTTPS email API — works on Render free (SMTP ports are blocked there)."""
     api_key = os.getenv("RESEND_API_KEY", "").strip()
-    from_addr = (
-        os.getenv("RESEND_FROM", "").strip() or "Foundry Mail <onboarding@resend.dev>"
-    )
+    from_addr = _resend_from()
     subject = draft.subject
     body = _build_body(founder, draft)
 
